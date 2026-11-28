@@ -62,18 +62,16 @@
   transition: color 0.2s;
   height:29px;
   width:29px;
-
-
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  color: #222;
 }
 
 .chat-button:hover {
   background-color: #ffffff80;
-}
-
-.arrow{
-  border-radius: 100px;
-  width:25px;
-  padding-top: 2px;
 }
 
 .parent {

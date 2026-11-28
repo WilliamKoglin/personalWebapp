@@ -22,6 +22,7 @@ return (
     <div className='about-box'>
       <h4>About This Project</h4>
       <p>This website was made by an intern William Koglin, during the summer of his junior year of high school. This website contains his first attempt at putting elements on a website, his first experience at api calling, and his first interaction with putting guidelines on an AI model.</p>
+      <p className="project-update"><strong>Project update:</strong> As of 11/27/2027, the recipe and joke features have been trimmed from the app because the SampleAPIs sources were discontinued. The homepage remains to preserve the project's origin, and the chat is the active feature.</p>
     </div>
 
     

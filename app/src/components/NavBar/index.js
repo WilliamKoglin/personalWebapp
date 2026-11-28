@@ -6,26 +6,17 @@ const Navbar = () => {
   const navigate = useNavigate();
 
   const homenav = () => {
-    navigate("/home");
+    navigate("/");
   };
   const willnav = () => {
     navigate("/will");
   };
-    const imagenav = () => {
-    navigate("/will/images");
-  };
-    const willapinav = () => {
-    navigate("/will/api");
-  }
   return (
     <div className='navBar'>
-
-                <div class="header-buttons">
-                <div class="header-button" onClick={homenav}> Home</div>
-                <div class="header-button" onClick={willnav}>William's Page</div>
-                <div class="header-button" onClick={willapinav}>Api Calling</div>
-                <div class="header-button" onClick={imagenav}>Images</div>
-                </div> 
+      <div className="header-buttons">
+        <button type="button" className="header-button" onClick={homenav}>Home</button>
+        <button type="button" className="header-button" onClick={willnav}>Chat with William</button>
+      </div>
     </div>
   );
 };
