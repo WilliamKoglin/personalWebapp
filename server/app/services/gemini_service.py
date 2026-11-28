@@ -11,7 +11,7 @@ from app.utilities.token_trimming_util import trim_conversation_history
 
 MAX_INPUT_TOKENS = 1200
 MAX_OUTPUT_TOKENS = 500
-DEFAULT_MODEL = "gemini-3.8-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 load_dotenv()
 
