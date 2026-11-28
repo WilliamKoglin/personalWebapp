@@ -27,6 +27,11 @@ position: relative;
 text-decoration: none;
 padding: 5px 5px 5px 5px;
 font-size: 25px;
+color: inherit;
+font-family: inherit;
+background: transparent;
+border: 0;
+cursor: pointer;
 }
 
 .header-button:hover {

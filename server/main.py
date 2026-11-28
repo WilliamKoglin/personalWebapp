@@ -3,6 +3,7 @@ from app.api import will_endpoints
 
 
 from fastapi.middleware.cors import CORSMiddleware
+import os
 
 if __name__ == "__main__":
     import uvicorn
@@ -10,7 +11,11 @@ if __name__ == "__main__":
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=[
+        origin.strip()
+        for origin in os.getenv("FRONTEND_ORIGINS", "http://localhost:3000").split(",")
+        if origin.strip()
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

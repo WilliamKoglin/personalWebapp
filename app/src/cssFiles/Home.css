@@ -2,8 +2,10 @@
     color: white;
     display: flex;
     flex-direction: column;
-    max-height: 100vh;
-    overflow-y: hidden;
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-y: auto;
 }
 
 .home-header{
@@ -11,15 +13,15 @@
     flex-direction: row;
     justify-content: space-evenly;
     margin-top: 15vh;
-    height: 60vh;
+    min-height: 60vh;
 }
 
 .about-box{
-    margin-top: 2vh;
+    width: min(90%, 1000px);
+    margin: 2vh auto 4vh;
     display: flex;
     flex-direction: column;
-    height: 15vh;
-    gap: 1vh;
+    gap: 12px;
 }
 
 .about-box h4,.about-box p {
@@ -49,4 +51,23 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
+}
+
+@media (max-width: 700px) {
+  .home-header {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    height: auto;
+    margin-top: 100px;
+  }
+
+  .home-header-middle,
+  .home-header-right {
+    width: 90%;
+  }
+
+  .home-image {
+    max-height: 35vh;
+  }
 }

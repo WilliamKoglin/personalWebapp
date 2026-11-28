@@ -3,12 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/NavBar";
 import Home from "./pages/Home";
-
-import Will from "./pages/Will/WillChat";
-
-import WillImages from "./pages/Will/WillImages";
-
-import WillApi from "./pages/Will/WillApi";
+import WillChat from "./pages/Will/WillChat";
 
 function App() {
   return (
@@ -19,10 +14,7 @@ function App() {
           <Routes>
             <Route path="/Home" element={<Home />} />
             <Route path="/" element={<Home />} />
-            
-            <Route path="/will" element={<Will />} />
-            <Route path="/will/api" element={<WillApi />} />
-            <Route path="/will/images" element={<WillImages />} />
+            <Route path="/will" element={<WillChat />} />
           </Routes>
         </Router>
       </header>

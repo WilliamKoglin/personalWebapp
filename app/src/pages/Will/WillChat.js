@@ -1,7 +1,9 @@
 import React, { useState, useRef, useEffect } from "react";
 import "../../cssFiles/WillChat.css";
 
-function Ben() {
+const API_BASE_URL = process.env.REACT_APP_API_BASE_URL || "http://localhost:8000";
+
+function WillChat() {
   const [note, setNote] = useState("");
   const [messages, setMessages] = useState([]);
   const dummy = useRef();  
@@ -18,7 +20,7 @@ function Ben() {
   setNote("");
 
   try {
-    const res = await fetch("http://localhost:8000/will/generate", {
+    const res = await fetch(`${API_BASE_URL}/will/generate`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -75,12 +77,12 @@ function Ben() {
             }
           }}
         />
-        <div onClick={submit_function} className="chat-button">
-          <img src="assets/arrow.png" className="arrow" alt="arrow" />
-        </div>
+        <button type="button" onClick={submit_function} className="chat-button" aria-label="Send message">
+          ↑
+        </button>
       </div>
     </div>
   );
 }
 
-export default Ben;
+export default WillChat;
