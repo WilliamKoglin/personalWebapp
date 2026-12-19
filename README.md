@@ -5,7 +5,7 @@ A small React and FastAPI web application built as a personal project. It preser
 ## What the app includes
 
 - **Home (`/`)** — an introduction to the project and its origin.
-- **Chat with William (`/will`)** — a chat interface. The backend sends the conversation, a custom persona prompt, and resume context to Gemini.
+- **Chat with William (`/will`)** — a chat interface. The backend sends the conversation, a custom persona prompt, and resume context to Gemini. The token limit for the conversation is 1200 tokens for a conversation sent to the Gemini API.
 
 > **Project update:** As of 11/27/2027, the recipe and joke features have been trimmed from the app because the SampleAPIs sources were discontinued. The homepage remains to preserve the project's origin, and the chat is the active feature.
 
